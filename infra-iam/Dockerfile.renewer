@@ -1,4 +1,4 @@
-FROM smallstep/step-cli:0.31.0
+FROM smallstep/step-cli:0.31.1
 
 USER root
 
